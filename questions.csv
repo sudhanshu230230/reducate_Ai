@@ -1,0 +1,26 @@
+id,type,question,expected_answer,pdf_page
+1,easy,What is the total number of credits for the four-year B.Tech programme?,163,15
+2,easy,How many credits are given to Program Core Courses in the category breakup?,54,15
+3,easy,How many credits is one hour of lecture per week worth?,1 credit,15
+4,easy,How long is the induction program for new students?,Three weeks,20
+5,easy,What minimum percentage must a student score to pass a theory course?,At least 40% in both internal assessment and end semester exam,21
+6,easy,What grade is assigned for marks in the range 81-90?,AB/A,21
+7,easy,In which semester is Machine Learning (PC208) taught?,Semester IV,26
+8,easy,How many credits does Applied AI (PC305) carry?,4.5,26
+9,easy,How many open elective courses are there and how many credits do they total?,"5 courses, 15 credits",19
+10,easy,How often must an industrial visit be arranged for students?,Once every semester,20
+11,hard,How does the internal assessment weightage differ between theory and practical courses?,"Theory 40%, practical 60%",21
+12,hard,"Which has more credits, Basic Science Courses or Engineering Science Courses, and by how many?","Basic Science, by 1 (23 vs 22)",15
+13,hard,How many more total credits does Semester III have than Semester I?,9 (27.5 vs 18.5),25
+14,hard,Which semester has the highest total credits?,Semester III (27.5),25 26 27
+15,hard,What is the combined credit total of Professional Electives and Open Electives?,33 (18 + 15),15
+16,hard,"Which mandatory non-credit courses must students take, and in which semesters?","Sports and Yoga (I), Environmental Science (IV), Indian Constitution (V)",20
+17,hard,When must the one-week orientation workshop be conducted and what is its focus?,"Winter break after fifth semester; professional, industry or entrepreneurial orientation",20
+18,hard,Which subjects can Professional Elective III be chosen from in Semester VII?,"At least one of Computer Vision and Image Processing, NLP, Speech Processing",27
+19,hard,"What grade does a student with 45 marks get, and what about a student with 46?",45 is DD/D; 46 is CD/C,21
+20,hard,"What are the two summer internships, in which semesters, and what are their credits?","Internship I: Semester V, 1.5; Internship II: Semester VII, 3",19
+21,not_in_document,What is the annual tuition fee for this programme?,Not found in the document.,
+22,not_in_document,What is the average placement salary of graduates?,Not found in the document.,
+23,not_in_document,What is the last date to apply for admission?,Not found in the document.,
+24,not_in_document,How many seats does MGM University have in this programme?,Not found in the document.,
+25,not_in_document,What minimum JEE Main rank is needed for admission?,Not found in the document.,

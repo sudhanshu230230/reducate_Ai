@@ -1,0 +1,46 @@
+﻿id,type,question,expected_answer,pdf_page,answer,retrieved_pages,seconds,score
+1,easy,What is the total number of credits for the four-year B.Tech programme?,163,15,163,15 18 17 19,17.0,
+2,easy,How many credits are given to Program Core Courses in the category breakup?,54,15,54,17 15 19 18,17.3,
+3,easy,How many credits is one hour of lecture per week worth?,1 credit,15,1 Credit,15 65 17 5,16.7,
+4,easy,How long is the induction program for new students?,Three weeks,20,The induction program has a three-week duration.,147 5 20 149,21.9,
+5,easy,What minimum percentage must a student score to pass a theory course?,At least 40% in both internal assessment and end semester exam,21,40%,21 55 21 77,17.5,
+6,easy,What grade is assigned for marks in the range 81-90?,AB/A,21,AB/A,21 21 72 19,17.4,
+7,easy,In which semester is Machine Learning (PC208) taught?,Semester IV,26,Not found in the document.,95 96 96 92,19.8,
+8,easy,How many credits does Applied AI (PC305) carry?,4.5,26,4.5,105 26 15 21,20.0,
+9,easy,How many open elective courses are there and how many credits do they total?,"5 courses, 15 credits",19,"Based on the provided passages, there are **5** open elective courses (OE) with a total of **15** credits. This information is found in the section titled ""AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering"" under the heading ""OPEN ELECTIVE COURSES [OE]"".",19 121 18 19,24.7,
+10,easy,How often must an industrial visit be arranged for students?,Once every semester,20,Every semester.,20 152 147 5,16.4,
+11,hard,How does the internal assessment weightage differ between theory and practical courses?,"Theory 40%, practical 60%",21,"For Theory courses, the internal assessment weightage is 40%, while for Practical Courses it is 60%.",21 71 64 72,19.1,
+12,hard,"Which has more credits, Basic Science Courses or Engineering Science Courses, and by how many?","Basic Science, by 1 (23 vs 22)",15,Engineering Science Courses have more credits. By 1 credit (22 credits vs 5.5 credits).,15 17 31 41,21.8,
+13,hard,How many more total credits does Semester III have than Semester I?,9 (27.5 vs 18.5),25,"Based on the ""Open Elective – II"" table in the document, Semester III has **1.5** credits and Semester I has **0** credits. Therefore, there are **1.5** more total credits in Semester III than in Semester I.",19 18 15 17,23.5,
+14,hard,Which semester has the highest total credits?,Semester III (27.5),25 26 27,"Based on the passage on page 16, Semester V (Course HS301 Entrepreneurship and Start-ups) has the highest total credits with 3 credits.",15 147 16 5,20.2,
+15,hard,What is the combined credit total of Professional Electives and Open Electives?,33 (18 + 15),15,18 + 15 = 33,18 19 121 19,16.4,
+16,hard,"Which mandatory non-credit courses must students take, and in which semesters?","Sports and Yoga (I), Environmental Science (IV), Indian Constitution (V)",20,"Based on the provided passages, there is no information regarding which mandatory non-credit courses students must take or in which semesters they are required to be taken. The document lists specific audit courses (e.g., Sports and Yoga, Environmental Science, Indian Constitution) but does not specify their semester requirements.",20 147 15 20,21.2,
+17,hard,When must the one-week orientation workshop be conducted and what is its focus?,"Winter break after fifth semester; professional, industry or entrepreneurial orientation",20,It is mandatory to conduct the One-week workshop during the winter break after the fifth semester. Its focus is on professional/industry/entrepreneurial orientation.,20 152 147 110,22.4,
+18,hard,Which subjects can Professional Elective III be chosen from in Semester VII?,"At least one of Computer Vision and Image Processing, NLP, Speech Processing",27,"Based on the document provided, Professional Elective III in Semester VII can be chosen from:
+
+*   Computer Vision and Image processing
+*   Natural Language Processing
+*   Speech Processing
+*   Genetic Algorithms
+*   Hidden Markov Models
+*   Artificial Neural Networks
+*   Support Vector Machines",18 15 121 121,22.3,
+19,hard,"What grade does a student with 45 marks get, and what about a student with 46?",45 is DD/D; 46 is CD/C,21,"Based on the provided text, a student with 45 marks gets a **DD/D** grade. A student with 46 marks gets a **CD/C+** grade.",21 21 72 67,22.6,
+20,hard,"What are the two summer internships, in which semesters, and what are their credits?","Internship I: Semester V, 1.5; Internship II: Semester VII, 3",19,"Based on the provided passages, there are three summer internships listed with different details:
+
+1.  **Summer Internship – I (EEC301)**
+    *   **Semester:** V (as per page 110) or VII (as per page 121). The curriculum table on page 19 lists it in Semester V.
+    *   **Credits:** 1.5
+
+2.  **Summer Internship – II (EEC403)**
+    *   **Semester:** VII (as per pages 121 and 19).
+    *   **Credits:** 3
+
+3.  **Summer Internship – III (EEC402 - Project II)**
+    *   **Semester:** VIII (as per page 27).
+    *   **Credits:** 7",122 19 110 27,44.5,
+21,not_in_document,What is the annual tuition fee for this programme?,Not found in the document.,,Not found in the document.,147 147 26 147,18.0,
+22,not_in_document,What is the average placement salary of graduates?,Not found in the document.,,Not found in the document.,5 153 5 21,14.7,
+23,not_in_document,What is the last date to apply for admission?,Not found in the document.,,Not found in the document.,147 147 147 152,19.8,
+24,not_in_document,How many seats does MGM University have in this programme?,Not found in the document.,,Not found in the document.,5 153 147 147,14.3,
+25,not_in_document,What minimum JEE Main rank is needed for admission?,Not found in the document.,,Not found in the document.,147 21 147 153,19.8,

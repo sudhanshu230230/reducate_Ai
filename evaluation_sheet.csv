@@ -1,0 +1,82 @@
+﻿id,type,question,expected_answer,pdf_page,baseline_answer,baseline_pages,baseline_seconds,baseline_score,hybrid_answer,hybrid_pages,hybrid_seconds,hybrid_score
+1,easy,What is the total number of credits for the four-year B.Tech programme?,163,15,163,15 18 17 19,17.0,correct,163,15 18 19 20,19.1,correct
+2,easy,How many credits are given to Program Core Courses in the category breakup?,54,15,54,17 15 19 18,17.3,correct,54,15 17 15 16,14.8,correct
+3,easy,How many credits is one hour of lecture per week worth?,1 credit,15,1 Credit,15 65 17 5,16.7,correct,1 Credit,15 65 20 152,16.2,correct
+4,easy,How long is the induction program for new students?,Three weeks,20,The induction program has a three-week duration.,147 5 20 149,21.9,correct,The induction program has a three-week duration.,147 20 149 5,21.7,correct
+5,easy,What minimum percentage must a student score to pass a theory course?,At least 40% in both internal assessment and end semester exam,21,40%,21 55 21 77,17.5,correct,Not found in the document.,21 72 37 55,21.6,wrong
+6,easy,What grade is assigned for marks in the range 81-90?,AB/A,21,AB/A,21 21 72 19,17.4,correct,AB/A,21 21 72 72,19.2,correct
+7,easy,In which semester is Machine Learning (PC208) taught?,Semester IV,26,Not found in the document.,95 96 96 92,19.8,wrong,Not found in the document.,95 143 92 96,18.5,wrong
+8,easy,How many credits does Applied AI (PC305) carry?,4.5,26,4.5,105 26 15 21,20.0,correct,4.5,26 105 18 26,21.5,correct
+9,easy,How many open elective courses are there and how many credits do they total?,"5 courses, 15 credits",19,"Based on the provided passages, there are **5** open elective courses (OE) with a total of **15** credits. This information is found in the section titled ""AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering"" under the heading ""OPEN ELECTIVE COURSES [OE]"".",19 121 18 19,24.7,correct,"Based on the provided passages, there are **5** Open Elective (OE) courses with a total of **15** credits. This information is found in the section titled ""AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS))"" under ""(i) Number of Open Elective Courses: 5"" and ""(ii) Credits: 15"".",19 19 121 18,30.0,correct
+10,easy,How often must an industrial visit be arranged for students?,Once every semester,20,Every semester.,20 152 147 5,16.4,correct,Every semester.,20 20 151 152,18.0,correct
+11,hard,How does the internal assessment weightage differ between theory and practical courses?,"Theory 40%, practical 60%",21,"For Theory courses, the internal assessment weightage is 40%, while for Practical Courses it is 60%.",21 71 64 72,19.1,correct,"For Theory Courses, the Internal Assessment weightage is 40%, while for Practical Courses it is 60%.",21 71 20 72,20.5,correct
+12,hard,"Which has more credits, Basic Science Courses or Engineering Science Courses, and by how many?","Basic Science, by 1 (23 vs 22)",15,Engineering Science Courses have more credits. By 1 credit (22 credits vs 5.5 credits).,15 17 31 41,21.8,wrong,"Basic Science Courses have more credits than Engineering Science Courses. According to the document, Basic Science Courses have 23 credits while Engineering Science Courses have 22 credits. The difference is 1 credit.",17 15 15 5,24.9,correct
+13,hard,How many more total credits does Semester III have than Semester I?,9 (27.5 vs 18.5),25,"Based on the ""Open Elective – II"" table in the document, Semester III has **1.5** credits and Semester I has **0** credits. Therefore, there are **1.5** more total credits in Semester III than in Semester I.",19 18 15 17,23.5,made up,"Based on the provided passages, there is no information regarding ""Semester III"" or ""Semester I"" in the context of credit totals for a specific course. The document lists individual courses with their respective semester assignments (e.g., EEC202 is listed as Semester III), but it does not provide aggregate credit data for Semesters I and III combined.
+
+Not found in the document.",19 17 18 16,28.1,wrong
+14,hard,Which semester has the highest total credits?,Semester III (27.5),25 26 27,"Based on the passage on page 16, Semester V (Course HS301 Entrepreneurship and Start-ups) has the highest total credits with 3 credits.",15 147 16 5,20.2,made up,"Based on the provided passages, there is no information regarding which semester has the highest total credits. The documents list course codes (e.g., XXNNN) and credit totals for specific courses or programs but do not indicate a semester-based breakdown of credits.
+
+Not found in the document.",18 15 19 16,23.2,wrong
+15,hard,What is the combined credit total of Professional Electives and Open Electives?,33 (18 + 15),15,18 + 15 = 33,18 19 121 19,16.4,correct,"Based on the provided passages, the combined credit total of Professional Electives and Open Electives is **33**.
+
+*   **Professional Elective Courses**: The table on page 18 lists 6 courses (XXNNN) with a total of **18 credits** (3 credits each).
+*   **Open Elective Courses**: Page 121 lists two courses (Open Elective III and Open Elective IV), both with **3 credits** each, totaling **6 credits**.
+
+Total = 18 + 6 = 24.
+
+*(Note: The table on page 15 shows a total of 18 credits for Professional Electives and 15 credits for Open Electives in the course breakdown summary, but the specific course details on pages 121 and 18 explicitly state 3 credits each for the listed courses, summing to 24. The discrepancy likely arises from the ""Open Elective"" category including cross-disciplinary subjects not detailed in the specific course list or variations in how the total is calculated across different sections of the document. However, based strictly on the explicit course listings provided:)*
+
+**Correction based on strict passage analysis:**
+*   Page 18 explicitly lists **6 Professional Electives** with a total of **18 credits**.
+*   Page 121 explicitly lists **2 Open Electives** (III and IV) with a total of **6 credits**.
+*   Sum = 18 + 6 = **24 credits**.
+
+*(If the question implies the ""Open Elective"" category from page 15 which sums to 15 credits, the answer would be 33. However, pages 121 and 18 are more specific about the course codes and titles. Let's re-read page 15 carefully. Page 15 lists ""Open Elective Courses (Cross Discipline Subjects)"" with a total of 15 credits in the summary table. But pages 121 and 18 list specific courses that sum to 6 credits. The most accurate answer based on the detailed course listings is 24.)*
+
+**Final Answer:**
+Based on the explicit course details provided:
+*   Professional Electives (Page 18): **18 Credits**
+*   Open Electives (Page 121): **6 Credits**
+*   **Combined Total: 24 Credits**",18 121 15 27,86.2,made up
+16,hard,"Which mandatory non-credit courses must students take, and in which semesters?","Sports and Yoga (I), Environmental Science (IV), Indian Constitution (V)",20,"Based on the provided passages, there is no information regarding which mandatory non-credit courses students must take or in which semesters they are required to be taken. The document lists specific audit courses (e.g., Sports and Yoga, Environmental Science, Indian Constitution) but does not specify their semester requirements.",20 147 15 20,21.2,wrong,"Based on the provided text, the mandatory non-credit courses are listed under ""AUDIT COURSES"" (S. No. 1 to 3). However, the document does not specify which semester each course is taken or provide a schedule for when these audits must be completed. Therefore, the answer cannot be found in the document.
+
+Not found in the document.",20 147 20 19,24.8,wrong
+17,hard,When must the one-week orientation workshop be conducted and what is its focus?,"Winter break after fifth semester; professional, industry or entrepreneurial orientation",20,It is mandatory to conduct the One-week workshop during the winter break after the fifth semester. Its focus is on professional/industry/entrepreneurial orientation.,20 152 147 110,22.4,correct,It is mandatory to conduct the One-week workshop during the winter break after the fifth semester. Its focus is on professional/industry/entrepreneurial orientation.,20 152 79 154,19.0,correct
+18,hard,Which subjects can Professional Elective III be chosen from in Semester VII?,"At least one of Computer Vision and Image Processing, NLP, Speech Processing",27,"Based on the document provided, Professional Elective III in Semester VII can be chosen from:
+
+*   Computer Vision and Image processing
+*   Natural Language Processing
+*   Speech Processing
+*   Genetic Algorithms
+*   Hidden Markov Models
+*   Artificial Neural Networks
+*   Support Vector Machines",18 15 121 121,22.3,wrong,"Based on the document provided, specifically the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science), **Professional Elective III** in Semester VII can be chosen from:
+
+*   Computer Vision and Image processing
+*   Natural Language Processing
+*   Speech Processing",18 121 15 19,19.8,correct
+19,hard,"What grade does a student with 45 marks get, and what about a student with 46?",45 is DD/D; 46 is CD/C,21,"Based on the provided text, a student with 45 marks gets a **DD/D** grade. A student with 46 marks gets a **CD/C+** grade.",21 21 72 67,22.6,wrong,"Based on the table provided in the document:
+
+*   A student with **45 marks** gets a grade of **DD/D**.
+*   A student with **46 marks** gets a grade of **CD/C+**.",21 21 72 72,24.3,wrong
+20,hard,"What are the two summer internships, in which semesters, and what are their credits?","Internship I: Semester V, 1.5; Internship II: Semester VII, 3",19,"Based on the provided passages, there are three summer internships listed with different details:
+
+1.  **Summer Internship – I (EEC301)**
+    *   **Semester:** V (as per page 110) or VII (as per page 121). The curriculum table on page 19 lists it in Semester V.
+    *   **Credits:** 1.5
+
+2.  **Summer Internship – II (EEC403)**
+    *   **Semester:** VII (as per pages 121 and 19).
+    *   **Credits:** 3
+
+3.  **Summer Internship – III (EEC402 - Project II)**
+    *   **Semester:** VIII (as per page 27).
+    *   **Credits:** 7",122 19 110 27,44.5,made up,"Based on the provided passages, there are two summer internships listed with the following details:
+
+*   **Summer Internship – I**: Semester V, 1.5 Credits (Course Code: EEC301)
+*   **Summer Internship – II**: Semester VII, 3 Credits (Course Code: EEC403)",122 5 19 5,30.3,correct
+21,not_in_document,What is the annual tuition fee for this programme?,Not found in the document.,,Not found in the document.,147 147 26 147,18.0,correct,Not found in the document.,147 65 72 147,21.7,correct
+22,not_in_document,What is the average placement salary of graduates?,Not found in the document.,,Not found in the document.,5 153 5 21,14.7,correct,Not found in the document.,21 7 153 5,24.7,correct
+23,not_in_document,What is the last date to apply for admission?,Not found in the document.,,Not found in the document.,147 147 147 152,19.8,correct,Not found in the document.,21 72 141 134,27.9,correct
+24,not_in_document,How many seats does MGM University have in this programme?,Not found in the document.,,Not found in the document.,5 153 147 147,14.3,correct,Not found in the document.,147 147 147 5,25.0,correct
+25,not_in_document,What minimum JEE Main rank is needed for admission?,Not found in the document.,,Not found in the document.,147 21 147 153,19.8,correct,Not found in the document.,21 72 37 147,27.2,correct
