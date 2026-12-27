@@ -1,0 +1,38 @@
+{
+  "run_type": "three-question RAM follow-up (not full accuracy evaluation)",
+  "model": "qwen3.5:2b",
+  "memory_definition": "Approximate peak sampled combined working-set/RSS of current Python process plus all Ollama processes and their descendants; shared memory may be counted twice. Warm-up excluded.",
+  "measurements": [
+    {
+      "retrieval": "vector",
+      "questions": 3,
+      "question_ids": [
+        "1",
+        "15",
+        "21"
+      ],
+      "average_seconds": 21.2,
+      "approx_peak_combined_rss_gb": 3.453,
+      "python_and_ollama_sampling_interval_seconds": 0.25,
+      "samples": 231,
+      "ollama_process_detected": true,
+      "score_status": "New answers not manually scored"
+    },
+    {
+      "retrieval": "hybrid",
+      "questions": 3,
+      "question_ids": [
+        "1",
+        "15",
+        "21"
+      ],
+      "average_seconds": 44.93,
+      "approx_peak_combined_rss_gb": 2.775,
+      "python_and_ollama_sampling_interval_seconds": 0.25,
+      "samples": 465,
+      "ollama_process_detected": true,
+      "score_status": "New answers not manually scored"
+    }
+  ],
+  "note": "New run; do not combine these times or answers with original benchmark scores. Score new full-run answers manually before reporting accuracy."
+}

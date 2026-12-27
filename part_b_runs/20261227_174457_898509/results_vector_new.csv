@@ -1,0 +1,4 @@
+﻿id,type,question,expected_answer,pdf_page,retrieval,answer,retrieved_pages,seconds,score
+1,easy,What is the total number of credits for the four-year B.Tech programme?,163,15,vector,163,15 18 17 19,21.0,
+15,hard,What is the combined credit total of Professional Electives and Open Electives?,33 (18 + 15),15,vector,18 + 15 = 33,18 19 121 19,20.9,
+21,not_in_document,What is the annual tuition fee for this programme?,Not found in the document.,,vector,Not found in the document.,147 147 26 147,21.7,

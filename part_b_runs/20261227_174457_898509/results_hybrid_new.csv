@@ -1,0 +1,24 @@
+﻿id,type,question,expected_answer,pdf_page,retrieval,answer,retrieved_pages,seconds,score
+1,easy,What is the total number of credits for the four-year B.Tech programme?,163,15,hybrid,163,15 18 19 20,15.5,
+15,hard,What is the combined credit total of Professional Electives and Open Electives?,33 (18 + 15),15,hybrid,"Based on the provided passages, the combined credit total of Professional Electives and Open Electives is **33**.
+
+*   **Professional Elective Courses**: The table on page 18 lists 6 courses (XXNNN) with a total of **18 credits** (3 credits each).
+*   **Open Elective Courses**: Page 121 lists two courses (Open Elective III and Open Elective IV), both with **3 credits** each, totaling **6 credits**.
+
+Total = 18 + 6 = 24.
+
+*(Note: The table on page 15 shows a total of 18 credits for Professional Electives and 15 credits for Open Electives in the course breakdown summary, but the specific course details on pages 121 and 18 explicitly state 3 credits each for the listed courses, summing to 24. The discrepancy likely arises from the ""Open Elective"" category including cross-disciplinary subjects not detailed in the specific course list or variations in how the total is calculated across different sections of the document. However, based strictly on the explicit course listings provided:)*
+
+**Correction based on strict passage analysis:**
+*   Page 18 explicitly lists **6 Professional Electives** with a total of **18 credits**.
+*   Page 121 explicitly lists **2 Open Electives** (III and IV) with a total of **6 credits**.
+*   Sum = 18 + 6 = **24 credits**.
+
+*(If the question implies the ""Open Elective"" category from page 15 which sums to 15 credits, the answer would be 33. However, pages 121 and 18 are more specific about the course codes and titles. Let's re-read page 15 carefully. Page 15 lists ""Open Elective Courses (Cross Discipline Subjects)"" with a total of 15 credits in the summary table. But pages 121 and 18 list specific courses that sum to 6 credits. The most accurate answer based on the detailed course listings is 24.)*
+
+**Final Answer:**
+Based on the explicit course details provided:
+*   Professional Electives (Page 18): **18 Credits**
+*   Open Electives (Page 121): **6 Credits**
+*   **Combined Total: 24 Credits**",18 121 15 27,94.6,
+21,not_in_document,What is the annual tuition fee for this programme?,Not found in the document.,,hybrid,Not found in the document.,147 65 72 147,24.7,
